@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Valentine's Galaxy</title>
+    <link rel="stylesheet" href="/FinalValentine/finalval.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Section 1: Valentine's Love Words & Origin -->
+        <section class="section-love-words" id="sec1">
+            <div class="floating-hearts"></div>
+            <div class="hero-content">
+                <div class="profile-heart">
+                    <div class="profile-pic"></div>
+                    <h1 class="hero-name">Valentine's Magic</h1>
+                </div>
+                <div class="love-slides-container">
+                    <div class="love-slide active">
+                        <h2 class="slide-title">To My Forever Love 💖</h2>
+                        <p class="slide-text">You make every heartbeat count. In your eyes, I found my home. Every moment with you feels like the first kiss under starlight.</p>
+                    </div>
+                    <div class="love-slide">
+                        <h2 class="slide-title">My Heart's Queen 👑</h2>
+                        <p class="slide-text">Your smile lights galaxies. You are my strength, my muse, my everything. With you, every day feels like Valentine's Day.</p>
+                    </div>
+                    <div class="love-slide">
+                        <h2 class="slide-title">My King of Hearts 💕</h2>
+                        <p class="slide-text">Your arms are my safe haven. You protect my dreams and make them real. Forever grateful for your endless love.</p>
+                    </div>
+                    <div class="love-slide">
+                        <h2 class="slide-title">Origin of Valentine's ❤️</h2>
+                        <p class="slide-text">Celebrated since 3rd century Rome. St. Valentine secretly married soldiers' lovers against Emperor Claudius II's ban. His love defied death—executed Feb 14, 269 AD. Chaucer made it romantic in 1382.</p>
+                    </div>
+                </div>
+                <div class="slide-nav">
+                    <button class="nav-btn prev-slide">‹</button>
+                    <span class="slide-indicator">1/4</span>
+                    <button class="nav-btn next-slide">›</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Love Message Contact Form -->
+        <section class="section-contact" id="sec2">
+            <div class="section-header">
+                <h2 class="section-title">Send Love Message 💌</h2>
+                <p class="section-subtitle">Share your heart with your loved one</p>
+            </div>
+            <form class="love-form" id="loveForm">
+                <div class="form-group">
+                    <input type="text" id="senderName" placeholder="Your Name 💕" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="senderEmail" placeholder="Your Email 📧" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="recipientName" placeholder="To My Love 💖" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="loveMessage" placeholder="Pour your heart out... 'You are my sunshine, my only sunshine...'" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="submit-love">Send Eternal Love 🚀</button>
+            </form>
+            <div class="form-response" id="formResponse"></div>
+        </section>
+
+        <!-- Section 3: Shared Love Moments Gallery -->
+        <section class="section-moments" id="sec3">
+            <div class="section-header">
+                <h2 class="section-title">Our Precious Moments 📸</h2>
+                <p class="section-subtitle">Upload & share memories with your love</p>
+            </div>
+            <div class="upload-zone" id="uploadZone">
+                <div class="upload-content">
+                    <div class="upload-icon">💕</div>
+                    <h3>Drop your love photos here</h3>
+                    <p>or click to browse moments with your partner</p>
+                    <input type="file" id="momentUpload" accept="image/*" multiple>
+                </div>
+            </div>
+            <div class="moments-gallery" id="momentsGallery">
+                <!-- Moments will appear here -->
+            </div>
+        </section>
+
+        <!-- Section 4: Footer with Navigation -->
+        <section class="section-footer" id="sec4">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Made with ❤️ by Eugene Kamau Mwangi</h3>
+                    <p>Software Engineer | Nairobi, Kenya | Crafting Digital Love Stories</p>
+                    <div class="social-links">
+                        <a href="tel:+254712345678">📞 +254 797169770</a>
+                        <a href="mailto:eugene@example.com">✉️ eugenekamau0@gmail.com</a>
+                        <a href="#">💼 Portfolio</a>
+                        <a href="#">🐦 Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>Quick Love Journey</h4>
+                    <a href="#sec1">💖 Love Words</a>
+                    <a href="#sec2">💌 Send Message</a>
+                    <a href="#sec3">📸 Our Moments</a>
+                    <a href="#sec4">👨‍💻 Creator</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Eugene Kamau Mwangi - Cosmic Valentine's Galaxy 💫 All Rights Reserved</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="/FinalValentine/finalval.js"></script>
+</body>
+</html>
